@@ -158,13 +158,13 @@ Markdown allows to produce, without rewriting the text, a document in different 
 # Code
 
 The main features of Markdown are summarized here.
-The full documentation is on-line[^4].
+The full documentation is on-line[^4].$$S = c A^z$$ {#eq-arrhenius}
 
 [^4]: <https://quarto.org/docs/authoring/markdown-basics.html/>
 
 ## R and other code
 
-R code is included in code chunks:
+R code is included in code chunks (see @eq-arrhenius):
 
 ```{r cars}
 #| echo: true
